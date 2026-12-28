@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: equitydesk-public-pilot
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: ALPHA_VANTAGE_KEY
+        sync: false
